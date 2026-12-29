@@ -1,0 +1,13 @@
+---
+title: "Projects"
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  fields: [image, title, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+[One sentence introducing your research projects.]

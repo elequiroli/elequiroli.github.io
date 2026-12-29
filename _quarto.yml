@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/"
+  resources:
+    - assets/cv.pdf
+    - assets/fonts/
+
+website:
+  title: "Eleonora Quiroli"
+  site-url: https://elequiroli.github.io
+  description: "Eleonora Quiroli, neuroscientist interested in sensory processing and neural circuits."
+  navbar:
+    left: []
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Projects
+        href: projects/index.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    # TODO: replace the LinkedIn and email links (also in index.qmd)
+    center:
+      - icon: github
+        href: https://github.com/elequiroli
+        aria-label: GitHub
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=5JaTdNQAAAAJ&hl=it&oi=ao
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: https://www.linkedin.com/
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:your.name@example.com
+        aria-label: Email
+      - icon: download
+        href: assets/cv.pdf
+        aria-label: Download CV
+
+lang: en
+
+format:
+  html:
+    # The first theme listed is the default; visitors can switch in the menu
+    theme:
+      dark: [default, styles.scss, dark.scss]
+      light: [default, styles.scss, light.scss]
+    css: fonts.css
+    toc: false

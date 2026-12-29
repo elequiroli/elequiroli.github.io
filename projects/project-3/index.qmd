@@ -1,0 +1,26 @@
+---
+title: "[Project 3 title]"
+description: "[One-line description of the project]"
+date: 2026-01-01 # placeholder: the newest projects are listed first
+image: image.svg
+image-alt: "Placeholder image for project 3"
+toc: true
+---
+
+![[Figure caption]](image.svg){fig-alt="Placeholder image for project 3"}
+
+## Background
+
+[What is the question, and why does it matter?]
+
+## Methods
+
+[How did you study it?]
+
+## Results
+
+[What did you find?]
+
+## Links
+
+[Paper, code, data or poster]

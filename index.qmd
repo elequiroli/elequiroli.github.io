@@ -1,0 +1,56 @@
+---
+title: "Eleonora Quiroli"
+subtitle: "[Your position] · [Your lab, institution]"
+about:
+  id: about-me
+  template: trestles
+  image: assets/img/profile.svg
+  image-alt: "Portrait of Eleonora Quiroli"
+  image-shape: round
+  # TODO: replace the Google Scholar, LinkedIn and email links with your own
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/elequiroli
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=5JaTdNQAAAAJ&hl=it&oi=ao
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/
+    - icon: envelope
+      text: Email
+      href: mailto:your.name@example.com
+    - icon: download
+      text: Download CV
+      href: assets/cv.pdf
+listing:
+  id: recent-projects
+  contents: "projects/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  sort: "date desc"
+  max-items: 3
+  fields: [image, title, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {#about-me}
+
+I am a neuroscientist interested in sensory processing and neural circuits.
+
+[Short bio: two or three sentences about your background and the questions that interest you.]
+
+## What I'm doing
+
+[Your current work: what you are studying, how you study it, and why it matters.]
+
+:::
+
+## Recent projects {#latest}
+
+::: {#recent-projects}
+:::
+
+[See all projects →](projects/index.qmd)

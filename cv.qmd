@@ -1,0 +1,40 @@
+---
+title: "Curriculum vitae"
+toc: true
+---
+
+[Download CV (PDF)](assets/cv.pdf){.btn .btn-primary download="Eleonora_Quiroli_CV.pdf"}
+
+## Education
+
+**[Degree]**, [Institution] · [Start – end]
+
+[Thesis title or topic]
+
+## Research experience
+
+**[Position]**, [Lab, institution] · [Start – end]
+
+[What you worked on]
+
+## Publications
+
+[Authors]. [Title]. *[Journal]*, [year].
+
+## Talks and posters
+
+**[Title]**, [talk or poster], [event, place] · [Year]
+
+## Teaching
+
+**[Course and role]**, [Institution] · [Year]
+
+## Skills
+
+- **Experimental:** [techniques]
+- **Computational:** [languages and tools]
+- **Languages:** [languages]
+
+## Awards
+
+**[Award]**, [Organisation] · [Year]

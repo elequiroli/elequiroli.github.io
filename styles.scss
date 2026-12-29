@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+
+// Shared by both themes. Colours are set in dark.scss and light.scss.
+$link-color: $primary;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $primary;
+$border-color: $line;
+$footer-bg: $body-bg;
+$footer-fg: $muted;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+
+.navbar {
+  border-bottom: 1px solid $line;
+}
+
+.navbar-title {
+  font-weight: 600;
+}
+
+h2,
+.h2 {
+  border-bottom: 0;
+  margin-top: 2.25rem;
+}
+
+// Name on the homepage. The Figtree font is loaded in fonts.css.
+.quarto-about-trestles .title {
+  color: $primary;
+  font-family: Figtree, system-ui, -apple-system, sans-serif;
+  font-size: 2.7rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+// Softer divider lines on the homepage and in "On this page"
+.quarto-about-trestles .about-entity,
+.sidebar nav[role="doc-toc"] > ul li > a:not(.active) {
+  border-color: $line !important;
+}
+
+.quarto-grid-item {
+  background-color: $card-surface;
+  border-color: $line;
+  transition: border-color 0.15s ease;
+
+  &:hover {
+    border-color: $primary;
+  }
+}
+
+// Space between the profile and the recent projects on the homepage
+#latest {
+  margin-top: 3rem;
+}
+
+// Icon bar fixed to the bottom of every page
+body {
+  padding-bottom: 4rem;
+}
+
+.nav-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  min-height: 0;
+  padding: 0.35rem 1rem;
+  background-color: $body-bg;
+  border-top: 1px solid $line;
+
+  .nav-footer-left,
+  .nav-footer-right {
+    display: none;
+  }
+
+  .nav-footer-center {
+    min-height: 0;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .footer-items {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0;
+  }
+
+  .nav-link {
+    color: $muted;
+    font-size: 1.3rem;
+    padding: 0.25rem 0.6rem;
+
+    &:hover,
+    &:focus-visible {
+      color: $primary;
+    }
+  }
+}

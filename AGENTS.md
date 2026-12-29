@@ -1,81 +1,26 @@
-# Agent Guidelines for al-folio
+# Agent guidelines
 
-A simple, clean, and responsive Jekyll theme for academics.
+Personal academic website of Eleonora Quiroli, a neuroscientist. Built with Quarto and hosted on GitHub Pages at <https://elequiroli.github.io>.
 
-## Quick Links by Role
+## Commands
 
-- **Are you a coding agent?** → Read [`.github/copilot-instructions.md`](.github/copilot-instructions.md) first (tech stack, build, CI/CD, common pitfalls & solutions)
-- **Customizing the site?** → See [`.github/agents/customize.agent.md`](.github/agents/customize.agent.md)
-- **Writing documentation?** → See [`.github/agents/docs.agent.md`](.github/agents/docs.agent.md)
-- **Need setup/deployment help?** → [INSTALL.md](INSTALL.md)
-- **Troubleshooting & FAQ?** → [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
-- **Customization & theming?** → [CUSTOMIZE.md](CUSTOMIZE.md)
-- **Quick 5-min start?** → [QUICKSTART.md](QUICKSTART.md)
+- `quarto preview`: local preview with live reload
+- `quarto render`: build the site into `_site/` (not committed)
 
-## Essential Commands
+## Structure
 
-### Local Development (Docker)
+- `_quarto.yml`: site settings, menu, footer, theme
+- `index.qmd`: homepage, including a listing of the 3 newest projects
+- `projects/index.qmd`: list of all projects
+- `projects/<name>/index.qmd`: one page per project; `date` controls the order
+- `cv.qmd`: complete CV; `assets/cv.pdf` is the downloadable version
+- `styles.scss`: shared fonts and layout; `dark.scss` (default) and `light.scss`: colours
+- Profile links appear in both `index.qmd` and the footer in `_quarto.yml`; keep them in sync
 
-The recommended approach is using Docker.
+## Rules
 
-```bash
-# Initial setup & start dev server
-docker compose pull && docker compose up
-# Site runs at http://localhost:8080
-
-# Rebuild after changing dependencies or Dockerfile
-docker compose up --build
-
-# Stop containers and free port 8080
-docker compose down
-```
-
-### Pre-Commit Checklist
-
-Before every commit, you **must** run these steps:
-
-1.  **Format Code:**
-    ```bash
-    # (First time only)
-    npm install --save-dev prettier @shopify/prettier-plugin-liquid
-    # Format all files
-    npx prettier . --write
-    ```
-2.  **Build Locally & Verify:**
-
-    ```bash
-    # Rebuild the site
-    docker compose up --build
-
-    # Verify by visiting http://localhost:8080.
-    # Check navigation, pages, images, and dark mode.
-    ```
-
-## Critical Configuration
-
-When modifying `_config.yml`, these **must be updated together**:
-
-- **Personal site:** `url: https://username.github.io` + `baseurl:` (empty)
-- **Project site:** `url: https://username.github.io` + `baseurl: /repo-name/`
-- **YAML errors:** Quote strings with special characters: `title: "My: Cool Site"`
-
-## Development Workflow
-
-- **Git & Commits:** For commit message format and Git practices, see [.github/GIT_WORKFLOW.md](.github/GIT_WORKFLOW.md).
-- **Code-Specific Instructions:** Consult the relevant instruction file for your code type.
-
-| File Type                                     | Instruction File                                                                                |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Markdown content (`_posts/`, `_pages/`, etc.) | [markdown-content.instructions.md](.github/instructions/markdown-content.instructions.md)       |
-| YAML config (`_config.yml`, `_data/`)         | [yaml-configuration.instructions.md](.github/instructions/yaml-configuration.instructions.md)   |
-| BibTeX (`_bibliography/`)                     | [bibtex-bibliography.instructions.md](.github/instructions/bibtex-bibliography.instructions.md) |
-| Liquid templates (`_includes/`, `_layouts/`)  | [liquid-templates.instructions.md](.github/instructions/liquid-templates.instructions.md)       |
-| JavaScript (`_scripts/`)                      | [javascript-scripts.instructions.md](.github/instructions/javascript-scripts.instructions.md)   |
-
-## Common Issues
-
-For troubleshooting, see:
-
-- [Common Pitfalls & Workarounds](.github/copilot-instructions.md#common-pitfalls--workarounds) in copilot-instructions.md
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for detailed solutions
-- [GitHub Issues](https://github.com/alshedivat/al-folio/issues) to search for your specific problem.
+- Never invent facts about Eleonora or the research. Mark missing details as placeholders in square brackets, e.g. `[Your position]`.
+- Do not publish contact details or unpublished results without explicit approval.
+- Keep the site simple: prefer built-in Quarto features to custom code.
+- Run `quarto render` and fix any warnings before committing.
+- Do not push without approval. Pushes to `main` are intended to publish the live site.
