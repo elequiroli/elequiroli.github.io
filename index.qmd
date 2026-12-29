@@ -1,13 +1,13 @@
 ---
 title: "Eleonora Quiroli"
-subtitle: "[Your position] · [Your lab, institution]"
+subtitle: "PhD candidate in Systems Neuroscience · [Institute of Science and Technology Austria (ISTA)](https://ista.ac.at/en/research/josch-group/)"
+description: "I am a neuroscientist interested in sensory processing and neural circuits."
 about:
   id: about-me
   template: trestles
-  image: assets/img/profile.svg
+  image: assets/img/ele-img.jpeg
   image-alt: "Portrait of Eleonora Quiroli"
   image-shape: round
-  # TODO: replace the Google Scholar, LinkedIn and email links with your own
   links:
     - icon: github
       text: GitHub
@@ -17,40 +17,45 @@ about:
       href: https://scholar.google.com/citations?user=5JaTdNQAAAAJ&hl=it&oi=ao
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/
+      href: https://at.linkedin.com/in/eleonora-quiroli-406177145
     - icon: envelope
       text: Email
-      href: mailto:your.name@example.com
-    - icon: download
-      text: Download CV
-      href: assets/cv.pdf
-listing:
-  id: recent-projects
-  contents: "projects/*/index.qmd"
-  type: grid
-  grid-columns: 3
-  sort: "date desc"
-  max-items: 3
-  fields: [image, title, description]
-  sort-ui: false
-  filter-ui: false
+      href: "#email" # the address is in assets/email.html
+    # HIDDEN (CV download)
+    # - icon: download
+      # text: Download CV
+      # href: assets/cv.pdf
+# HIDDEN (projects)
+# listing:
+  # id: recent-projects
+  # contents: "projects/*/index.qmd"
+  # type: grid
+  # grid-columns: 3
+  # sort: "date desc"
+  # max-items: 3
+  # fields: [image, title, description]
+  # sort-ui: false
+  # filter-ui: false
 ---
 
 ::: {#about-me}
 
-I am a neuroscientist interested in sensory processing and neural circuits.
+## What drives my research
 
-[Short bio: two or three sentences about your background and the questions that interest you.]
+I am a circuit physiologist who likes questions that connect different branches of neuroscience. In my PhD, I use large-scale calcium imaging to record how thousands of neurons in the retina respond to what the eye sees. Working with collaborators in proteomics, I ask how the molecules that give neurons their identity and wiring shape what a circuit computes. In our [recent preprint](https://doi.org/10.64898/2026.12.08.772311), this approach identified IgLON5 as a protein that direction-selective circuits need to work properly.
 
-## What I'm doing
+## Where I'm going next
 
-[Your current work: what you are studying, how you study it, and why it matters.]
+Next, I want to ask *why* circuits are wired the way they are: which problems they evolved to solve, and how evolution and development shape them to produce the behaviour an animal needs in its own environment.
 
 :::
 
+:::: {.content-hidden when-format="html"}
 ## Recent projects {#latest}
 
 ::: {#recent-projects}
 :::
 
 [See all projects →](projects/index.qmd)
+
+::::

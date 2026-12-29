@@ -3,9 +3,9 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "projects/"
+    - "!projects/" # HIDDEN (projects): remove the ! to show
   resources:
-    - assets/cv.pdf
+    # - assets/cv.pdf # HIDDEN (CV download)
     - assets/fonts/
 
 website:
@@ -17,12 +17,13 @@ website:
     right:
       - text: Home
         href: index.qmd
-      - text: Projects
-        href: projects/index.qmd
+      # HIDDEN (projects)
+      # - text: Projects
+        # href: projects/index.qmd
       - text: CV
         href: cv.qmd
   page-footer:
-    # TODO: replace the LinkedIn and email links (also in index.qmd)
+    # These links also appear in index.qmd; keep both in sync
     center:
       - icon: github
         href: https://github.com/elequiroli
@@ -31,14 +32,15 @@ website:
         href: https://scholar.google.com/citations?user=5JaTdNQAAAAJ&hl=it&oi=ao
         aria-label: Google Scholar
       - icon: linkedin
-        href: https://www.linkedin.com/
+        href: https://at.linkedin.com/in/eleonora-quiroli-406177145
         aria-label: LinkedIn
       - icon: envelope
-        href: mailto:your.name@example.com
+        href: "#email" # the address is in assets/email.html
         aria-label: Email
-      - icon: download
-        href: assets/cv.pdf
-        aria-label: Download CV
+      # HIDDEN (CV download)
+      # - icon: download
+        # href: assets/cv.pdf
+        # aria-label: Download CV
 
 lang: en
 
@@ -49,4 +51,5 @@ format:
       dark: [default, styles.scss, dark.scss]
       light: [default, styles.scss, light.scss]
     css: fonts.css
+    include-after-body: assets/email.html
     toc: false

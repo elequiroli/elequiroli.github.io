@@ -16,6 +16,7 @@ The site opens in your browser and refreshes when you save a file. Press `Ctrl+C
 | --- | --- |
 | Homepage: bio, picture, links | `index.qmd` |
 | Icon links in the bottom bar | `_quarto.yml` |
+| Email address (hidden from spam bots) | `assets/email.html` |
 | Projects | one folder per project in `projects/` |
 | CV page | `cv.qmd` |
 | Downloadable CV | replace `assets/cv.pdf` |
@@ -29,14 +30,29 @@ The CV is in two places, so update both.
 
 **The PDF:** export your CV as a PDF, name it `cv.pdf`, and use it to replace `assets/cv.pdf`. Keep that exact name and all the download buttons will use the new file.
 
-**The CV page:** open `cv.qmd` and replace the text in `[square brackets]`. Put the newest entries first. To add an entry, copy an existing one and leave an empty line between entries:
+**The CV page:** open `cv.qmd`. Each entry in a timeline looks like this:
 
 ```markdown
-## Education
+2020 – present
 
-**[Degree]**, [Institution] · [Start – end]
+:   **Your role**\
+    Lab or institution
 
-[Thesis title or topic]
+    <details><summary>Details</summary>
+
+    Longer description, hidden until someone clicks "Details".
+
+    </details>
+```
+
+To add an entry, copy an existing one and put the newest first. Keep the empty lines and the four spaces at the start of each line. The `Details` part is optional.
+
+Publications, teaching, fellowships and summer schools are simple lists. Copy an existing item that starts with `-` and change the text:
+
+```markdown
+- [2023]{.date}\
+  **Title**\
+  Place
 ```
 
 - `**text**` is bold and `*text*` is italic.

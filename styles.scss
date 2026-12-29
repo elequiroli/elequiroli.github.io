@@ -28,17 +28,89 @@ h2,
   margin-top: 2.25rem;
 }
 
-// Name on the homepage. The Figtree font is loaded in fonts.css.
-.quarto-about-trestles .title {
-  color: $primary;
-  font-family: Figtree, system-ui, -apple-system, sans-serif;
-  font-size: 2.7rem;
-  font-weight: 700;
-  line-height: 1.15;
+// Homepage: name and position across the top, photo and links beside the bio
+div.quarto-about-trestles {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+
+  // Lets the name move above the photo
+  .about-entity {
+    display: contents !important;
+  }
+
+  #title-block-header {
+    order: -1;
+    margin-bottom: 2rem;
+    text-align: left;
+  }
+
+  .title {
+    margin-bottom: 0.75rem;
+    color: $primary;
+    font-family: Figtree, system-ui, -apple-system, sans-serif; // loaded in fonts.css
+    font-size: clamp(2.7rem, 9vw, 4rem);
+    font-weight: 700;
+    line-height: 1.05;
+  }
+
+  .subtitle {
+    margin-bottom: 0;
+    color: $muted;
+    font-size: 1.10rem;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  // Sentence under the name and position
+  .description {
+    padding-top: 0.9rem;
+    font-size: 1.1rem;
+  }
+
+  .about-image {
+    justify-self: center;
+  }
+
+  .about-link {
+    color: $body-color !important;
+
+    &:hover {
+      color: $primary !important;
+    }
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: 21rem minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 2rem;
+
+    #title-block-header {
+      grid-column: 1 / -1;
+    }
+
+    .about-image {
+      grid-area: 2 / 1;
+    }
+
+    .about-links {
+      grid-area: 3 / 1;
+      align-content: flex-start;
+    }
+
+    .about-contents {
+      grid-area: 2 / 2 / span 2;
+      padding-left: 2rem !important;
+    }
+
+    // Lines up the first heading with the photo
+    .about-contents section:first-child > h2 {
+      margin-top: 0;
+    }
+  }
 }
 
-// Softer divider lines on the homepage and in "On this page"
-.quarto-about-trestles .about-entity,
+// Softer divider line in "On this page"
 .sidebar nav[role="doc-toc"] > ul li > a:not(.active) {
   border-color: $line !important;
 }
@@ -56,6 +128,194 @@ h2,
 // Space between the profile and the recent projects on the homepage
 #latest {
   margin-top: 3rem;
+}
+
+// CV page: section lines and timeline
+.cv-page h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid $line;
+}
+
+.timeline dl {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  column-gap: 1.5rem;
+  margin: 0;
+}
+
+// Date, with a dot and a line down to the next entry
+.timeline dt {
+  position: relative;
+  padding: 0 0 1.75rem 1.5rem;
+  color: $muted;
+  font-weight: 700;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0.5em;
+    left: 0;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background-color: $primary;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 1.4em;
+    bottom: -0.2em;
+    left: 0.25rem;
+    width: 1px;
+    background-color: $muted;
+    opacity: 0.5;
+  }
+
+  &:last-of-type::after {
+    display: none;
+  }
+}
+
+.timeline dd {
+  margin: 0;
+  padding-bottom: 1.75rem;
+
+  p {
+    margin-bottom: 0;
+  }
+
+  details {
+    margin: 0.5rem 0 0;
+    color: $muted;
+  }
+
+  summary {
+    display: inline-block;
+    cursor: pointer;
+    color: $muted;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 0.45em;
+      height: 0.45em;
+      margin-left: 0.6em;
+      border-right: 1px solid;
+      border-bottom: 1px solid;
+      transform: translateY(-0.2em) rotate(45deg);
+    }
+
+    &:hover {
+      color: $primary;
+    }
+  }
+
+  details[open] summary::after {
+    transform: translateY(0.05em) rotate(-135deg);
+  }
+}
+
+// On phones, the date sits above the entry
+@media (max-width: 600px) {
+  .timeline dl {
+    display: block;
+    border-left: 1px solid $line;
+    margin-left: 0.25rem;
+  }
+
+  .timeline dt {
+    padding: 0 0 0.1rem 1.25rem;
+
+    &::before {
+      left: -0.3rem;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .timeline dd {
+    padding-left: 1.25rem;
+  }
+}
+
+// CV page: one outlined card per publication
+.publications > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin-bottom: 1rem;
+    padding: 1.1rem 1.35rem;
+    border: 1px solid $line;
+    border-radius: 6px;
+    background-color: $card-surface;
+  }
+
+  strong a {
+    font-weight: 700;
+  }
+
+  p {
+    margin-bottom: 0.4rem;
+
+    &:last-child {
+      margin-bottom: 0;
+      color: $muted; // same grey as the dates
+      font-size: 0.95rem;
+
+      // Your name and the equal contribution note stand out
+      strong,
+      .note {
+        color: $body-color;
+      }
+    }
+  }
+}
+
+// CV page: keep links bold inside bold text
+.cv-page strong a {
+  font-weight: 700;
+}
+
+// CV page: places in the same grey as the dates
+.cv-page .place {
+  color: $muted;
+}
+
+// CV page: dated list; add .two-columns for a grid
+.cv-grid > ul {
+  display: grid;
+  gap: 1.5rem 2.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  p {
+    margin: 0;
+  }
+
+  .date {
+    color: $muted;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+}
+
+@media (min-width: 768px) {
+  .cv-grid.two-columns > ul {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 // Icon bar fixed to the bottom of every page

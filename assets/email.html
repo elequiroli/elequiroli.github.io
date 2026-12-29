@@ -1,0 +1,16 @@
+<script>
+  // Protects the email address from spam bots: it is put together only when
+  // someone points at, selects or clicks a link that goes to "#email".
+  // To change the address, edit the parts below.
+  (() => {
+    const name = ["eleonora", "quiroli"].join(".");
+    const site = ["ista", "ac", "at"].join(".");
+    const fill = (event) => {
+      const link = event.target.closest?.("a");
+      if (link && link.hash === "#email") {
+        link.href = ["mail", "to:", name, "@", site].join("");
+      }
+    };
+    ["pointerover", "focusin", "click"].forEach((type) => document.addEventListener(type, fill, true));
+  })();
+</script>

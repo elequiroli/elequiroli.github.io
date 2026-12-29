@@ -1,40 +1,238 @@
 ---
 title: "Curriculum vitae"
 toc: true
+body-classes: cv-page
 ---
 
+::: {.content-hidden when-format="html"}
 [Download CV (PDF)](assets/cv.pdf){.btn .btn-primary download="Eleonora_Quiroli_CV.pdf"}
-
-## Education
-
-**[Degree]**, [Institution] · [Start – end]
-
-[Thesis title or topic]
+:::
 
 ## Research experience
 
-**[Position]**, [Lab, institution] · [Start – end]
+::: timeline
 
-[What you worked on]
+September 2020 – present
+
+:   **PhD Student**\
+    [Jösch Lab](https://joesch-lab.pages.ist.ac.at/), Institute of Science and Technology Austria (ISTA)
+
+    <details><summary>Details</summary>
+
+    I study the wiring of the direction-selective circuit in the retina, and how impairments in this circuit affect the overall function of the retina. I perform large-scale calcium imaging recordings in the retina and analyse eye movement behaviour.
+
+    </details>
+
+March – August 2019
+
+:   **Pre-Doctoral Research Intern**\
+    [Laboratory of Dr. Rosa Cossart](https://www.inmed.fr/en/developpement-des-microcircuits-gabaergiques-corticaux-en), INMED, Marseille, France
+
+    <details><summary>Details</summary>
+
+    Topic: causal role of hub interneurons in the generation of early network oscillations.
+
+    </details>
+
+January 2018 – January 2019
+
+:   **Master's Thesis Research Project**\
+    [Laboratory of Prof. Egidio D'Angelo](https://dbbs.dip.unipv.it/it/node/132), Università di Pavia, Pavia, Italy
+
+    <details><summary>Details</summary>
+
+    Topic: A realistic single cell model of deep
+cerebellar nuclei neurons projecting to the inferior olive.
+    </details>    
+
+July – August 2017
+
+:   **Armenise-Harvard Summer Fellow**\
+    [Laboratory of Prof. Bernardo Sabatini](https://sabatini.hms.harvard.edu/), Department of Neurobiology, Harvard Medical School, Boston, USA
+
+July – September 2016
+
+:   **Undergraduate Summer Intern**\
+    [Laboratory of Prof. Andreas Offenhäusser](https://www.fz-juelich.de/profile/offenhaeusser_a), Institute of Bioelectronics, Forschungszentrum Jülich, Germany\
+    Funded by an IHRS BioSoft scholarship
+
+:::
+
+## Education
+
+::: timeline
+
+2020 – present
+
+:   **PhD in Neuroscience**\
+    Institute of Science and Technology Austria (ISTA)
+
+2013 – 2019
+
+:   **Honours Programme in Biomedical Sciences (Ordinary Course)**\
+    Institute for Advanced Study of Pavia ([IUSS](https://www.iusspavia.it/it))
+  
+    <details><summary>Details</summary>
+    Selective merit-based academic excellence programme attended alongside the main university degree, featuring interdisciplinary advanced courses in neurosciences, molecular pharmacology, and biomedical research.
+    </details> 
+
+2016 – 2019
+
+:   **MSc in Neurobiology, magna cum laude**\
+    University of Pavia, Italy
+
+    
+
+2013 – 2016
+
+:   **BSc in Biotechnology, magna cum laude**\
+    University of Pavia, Italy
+
+:::
 
 ## Publications
 
-[Authors]. [Title]. *[Journal]*, [year].
+::: publications
 
-## Talks and posters
+- **[A Compact Surface Proteomic Code for Neuronal Identity and Retinal Connectivity](https://doi.org/10.64898/2026.12.08.772311)**
 
-**[Title]**, [talk or poster], [event, place] · [Year]
+  Cavallini M\*, **Quiroli E**\*, Skarlatou S, Masson T, Li M, Sha J, Koppensteiner P, Gao J, Ibrahim D, Chu N, Gupta D, Sapinoso H, Ibargüen S, Shuster SA, Li J, Luo L, Wohlschlegel J, Joesch M, Peng YR. *bioRxiv* (preprint). 2026.\
+  [\*Equal contribution]{.note}
 
-## Teaching
+- **[Bombesin-like peptide recruits disinhibitory cortical circuits and enhances fear memories](https://doi.org/10.1016/j.cell.2021.09.013)**
 
-**[Course and role]**, [Institution] · [Year]
+  Melzer S, Newmark ER, Or Mizuno G, Hyun M, Philson AC, **Quiroli E**, Righetti B, Gregory MR, Huang KW, Levasseur J, Tian L, Sabatini BL. *Cell*. 2021.
 
-## Skills
+- **[Hippocampal hub neurons maintain distinct connectivity throughout their lifetime](https://doi.org/10.1038/s41467-020-18432-6)**
 
-- **Experimental:** [techniques]
-- **Computational:** [languages and tools]
-- **Languages:** [languages]
+  Bocchio M, Gouny C, Angulo-Garcia D, Toulat T, Tressard T, **Quiroli E**, Baude A, Cossart R. *Nature Communications*. 2020.
 
-## Awards
+- **[DeepCINAC: a deep-learning-based Python toolbox for inferring calcium imaging neuronal activity based on movie visualization](https://doi.org/10.1523/ENEURO.0038-20.2020)**
 
-**[Award]**, [Organisation] · [Year]
+  Denis J, Dard RF, **Quiroli E**, Cossart R, Picardo MA. *eNeuro*. 2020.
+
+:::
+
+## Selected Fellowships and Scholarships
+
+::: {.cv-grid .two-columns}
+
+- [2022 – 2025]{.date}\
+  **PhD fellowship**\
+  [Boehringer Ingelheim Fonds (BIF)](https://bifonds.de/fellowships-grants/phd-fellowships.html)
+
+- [2019]{.date}\
+  **Internship fellowship**\
+  [Erasmus+ traineeship](https://erasmus-plus.ec.europa.eu/opportunities/individuals/trainees) fellowship to conduct research at INSERM, Marseille
+
+- [2017]{.date}\
+  **Summer Internship fellowship**\
+  [Giovanni Armenise-Harvard Foundation](https://armeniseharvard.org/programs/summer-fellowship-program/)
+
+- [2013 – 2018]{.date}\
+  **Merit-based scholarship**\
+  Institute for Advanced Study of Pavia ([IUSS](https://www.iusspavia.it/it)),  [Collegio Nuovo](https://collegionuovo.it/), Pavia
+
+
+ 
+
+:::
+
+## Selected Talks and Presentations
+
+::: timeline
+
+2026
+
+:   **FENS Forum 2026**, [Barcelona, Spain]{.place} (poster)\
+    *A Combined Cell-Surface Proteomic and Functional Framework Identifies IgLON5 as a Regulator of Direction-Selective Circuits*
+
+2025
+
+:   **[European Retina Meeting 2025](https://erm2025.hu/program.html)**, [Pécs, Hungary]{.place} (talk)\
+    *Decoding Retinal Synaptic Connectivity and Function Through Cell-Surface Proteomics and High-Throughput Calcium Imaging*
+
+2024
+
+:   **FENS Forum 2024**, [Vienna, Austria]{.place} (poster)
+
+2023
+
+:   **Janelia conference: The Role of Adhesion Complexes, Cell Recognition, and Neural Activity during Circuit Assembly**, [Ashburn, Virginia, USA]{.place} (poster)\
+    *A large-scale functional approach to define retinal circuit (miss)wiring*
+
+:::
+
+## Teaching and mentoring
+
+::: cv-grid
+
+- [2023]{.date}\
+  **Teaching Assistant**, ISTA\
+  Courses: Python programming for biologists. Neuroscience Track Core Course.
+  
+- [Since 2020]{.date}\
+  **Tutor**, ISTA\
+  Rotation students in the first year of the PhD program.
+
+- [2018 – 2019]{.date}\
+  **Teaching Assistant**, University of Pavia\
+  Laboratory classes in neurobiology and basic molecular biology.
+
+:::
+
+## Industry experience
+
+::: timeline
+
+2019 – 2020
+
+:   **Junior RPA Developer**\
+    Avanade, Milan, Italy
+
+    <details><summary>Details</summary>
+
+    Robotic process automation at an IT consulting company.
+
+    </details>
+
+:::
+
+## Summer schools
+
+::: {.cv-grid .two-columns}
+
+- [2024]{.date}\
+  **[Computational Neuroscience](https://cajal-training.org/on-site/computational-neuroscience-2024/)**\
+  CAJAL course, Champalimaud Centre for the Unknown, [Lisbon, Portugal]{.place} (supported by fellowship)
+
+- [2023]{.date}\
+  **[Vision: A Platform for Linking Circuits, Perception & Behavior](https://meetings.cshl.edu/courses.aspx?course=C-VISION&year=23)**\
+  Cold Spring Harbor Laboratory, [Cold Spring Harbor, NY, USA]{.place} (supported by fellowship)
+
+- [2020]{.date}\
+  **Computational neuroscience**\
+  Neuromatch Academy
+
+:::
+
+## Community and outreach
+
+::: {.cv-grid .two-columns}
+
+- [2026]{.date}\
+  **PhD Application Pre-screener**, ISTA\
+  Reviewed applications to the ISTA PhD program.
+
+- [2025, 2026]{.date}\
+  **[Scientific Image Competition](https://iof.pages.ista.ac.at/iof-scientific-image-competition/)**, ISTA\
+  Retina images shown to the public at the Open Campus Day. 2nd place in 2025 with *Neural Bloom*.
+
+- [2023]{.date}\
+  **Conference Organiser**, ISTA\
+  [Young Scientist Symposium](https://yss23.pages.ist.ac.at/)
+
+- [Occasional]{.date}\
+  **Informal mentoring**, Collegio Nuovo students\
+  Advice on preparing applications for research internships or PhD program applications.
+:::

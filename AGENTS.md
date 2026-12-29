@@ -16,6 +16,7 @@ Personal academic website of Eleonora Quiroli, a neuroscientist. Built with Quar
 - `cv.qmd`: complete CV; `assets/cv.pdf` is the downloadable version
 - `styles.scss`: shared fonts and layout; `dark.scss` (default) and `light.scss`: colours
 - Profile links appear in both `index.qmd` and the footer in `_quarto.yml`; keep them in sync
+- `assets/email.html`: builds the email address on click; never write the address as plain text elsewhere
 
 ## Rules
 
