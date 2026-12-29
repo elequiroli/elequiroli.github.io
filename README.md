@@ -10,6 +10,10 @@ quarto preview
 
 The site opens in your browser and refreshes when you save a file. Press `Ctrl+C` to stop.
 
+## Publish changes
+
+Every push to the `main` branch updates the live site automatically, usually within a few minutes. Progress is shown in the Actions tab on GitHub.
+
 ## What to edit
 
 | To change | Edit |
